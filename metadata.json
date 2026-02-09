@@ -1,0 +1,8 @@
+{
+  "name": "Appraisal Dashboard",
+  "description": "Appraisal Dashboard WebApp",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "prompt": ""
+}
